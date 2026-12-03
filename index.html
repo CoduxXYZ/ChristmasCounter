@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown to Christmas</title>
+    <meta name="description" content="A live countdown to Christmas with falling snow, Santa's sleigh and a present to open.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <video id="video-bg" autoplay muted loop playsinline preload="auto">
+        <source src="bg.mp4" type="video/mp4">
+    </video>
+    <div class="bg-shade"></div>
+
+    <div class="garland" aria-hidden="true"><div class="garland-line"></div></div>
+    <div id="santa" aria-hidden="true"><span>🛷🎅🦌🦌</span></div>
+
+    <main class="page">
+        <h1 class="title festive">Countdown to Christmas</h1>
+        <p class="subtitle" id="subtitle">Until Christmas morning</p>
+
+        <section class="countdown" aria-live="off" aria-label="Time left until Christmas">
+            <div class="tile"><div class="tile-box"><div class="tile-value" id="days">0</div></div><div class="tile-label">Days</div></div>
+            <div class="tile"><div class="tile-box"><div class="tile-value" id="hours">00</div></div><div class="tile-label">Hours</div></div>
+            <div class="tile"><div class="tile-box"><div class="tile-value" id="minutes">00</div></div><div class="tile-label">Minutes</div></div>
+            <div class="tile"><div class="tile-box"><div class="tile-value" id="seconds">00</div></div><div class="tile-label">Seconds</div></div>
+        </section>
+
+        <p class="celebrate" id="celebrate">🎉 Merry Christmas! 🎉<br><a class="btn green" href="Present.html" style="margin-top:.6em;font-size:1rem">Open your present</a></p>
+        <p class="credit">Music: “Epic Christmas” by Maxko Music (chosic.com)</p>
+    </main>
+
+    <a class="presents-link" href="Present.html" title="Open a present" aria-label="Open a present">
+        <img src="presents.png" alt="A pile of wrapped Christmas presents">
+    </a>
+    <div class="presents-tip" aria-hidden="true">🎁 Click to open a gift!</div>
+    <div class="corner-tree" aria-hidden="true">🎄</div>
+
+    <script src="common.js"></script>
+    <script src="music.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
